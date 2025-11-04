@@ -1,6 +1,6 @@
 const TestController = {};
 const ENV = import.meta.env;
-
+//aqui van todas las llamadas a la api
 const API_URL = `http://${ENV.VITE_API_HOST}:${ENV.VITE_API_PORT}${ENV.VITE_API_BASE}`;
 
 TestController.callToApi = async () => {
